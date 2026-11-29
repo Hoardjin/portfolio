@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <link href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css" rel="stylesheet"/>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width, initial-scale=1" name="viewport"/>
+        <title data-i18n-text='[[0, "Accueil et à propos | Harvey Mouanda", "Home &amp; About Me | Harvey Mouanda"]]'>Accueil et à propos | Harvey Mouanda</title>
+        <link href="css/style.css" rel="stylesheet"/>
+        <script defer="" src="js/jquery.min.js">
+</script>
+        <script defer="" src="js/main.js">
+</script>
+        <script defer="" src="js/language.js"></script>
+        <script defer="" src="js/icons.js"></script>
+        <style>/* Changefix 1.6 — horizontal About Me tabs only */#about .about-tabs { display: flex; flex-direction: column; gap: 24px; overflow: visible; } #about .about-tabs .explorer-rail { width: 100%; display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 12px; transition: none; } #about .about-tabs .explorer-choice { min-width: 0; min-height: 64px; padding: 12px 10px; gap: 8px; font-size: 13px; } #about .about-tabs .explorer-choice[aria-expanded=true] { background: #713ac6; color: white; border-color: var(--accent); box-shadow: 3px 3px 0 #493064; } #about .about-tabs .explorer-choice[aria-expanded=true] .choice-num, #about .about-tabs .explorer-choice[aria-expanded=true] .choice-arrow { color: #fff; } #about .about-tabs .explorer-stage { width: 100%; flex: auto; animation: none; } #about .about-tabs .explorer-panel:not([hidden]) { display: grid; grid-template-columns: minmax(0,1.35fr) minmax(0,1fr); gap: 30px; min-height: 440px; padding: 28px; align-items: start; } #about .about-tabs .explorer-panel::after { display: none; } #about .about-tabs .about-copy { min-width: 0; overflow-wrap: anywhere; } #about .about-tabs .about-copy p { font-size: 16px; line-height: 1.8; } #about .about-tabs .explorer-thumb { float: none; width: 100%; margin: 0; padding: 16px; background: #10091c; border: 1px solid var(--border); } #about .about-tabs .explorer-thumb img { width: 100%; height: auto; max-height: 420px; aspect-ratio: 4/3; object-fit: contain; background: #090611; } #about .about-tabs .explorer-panel.is-entering { animation: about-reveal .3s ease both; } @keyframes about-reveal { from {  opacity: 0;  transform: translateY(12px); }  to {  opacity: 1;  transform: translateY(0); } } @media (max-width:900px){ #about .about-tabs .explorer-rail {  grid-template-columns: repeat(3,minmax(0,1fr)); } } @media (max-width:600px){ #about .about-tabs .explorer-rail {  grid-template-columns: repeat(2,minmax(0,1fr)); }  #about .about-tabs .explorer-panel:not([hidden]) {  grid-template-columns: 1fr;  padding: 18px;  min-height: 0;  gap: 18px; } }</style>
+        <style>#about .about-tabs #interests:not([hidden]) { grid-template-columns: 1fr; min-height: 0; } .interest-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; } .interest-card { background: #10091c; border: 1px solid var(--border); padding: 22px; transition: border-color .2s,box-shadow .2s; } .interest-card:hover { border-color: var(--accent); box-shadow: 3px 3px 0 #493064; } .interest-icon { color: var(--accent); font: 32px monospace; } .interest-card h4 { margin: 8px 0; color: var(--text); font-size: 19px; } .education-address { color: var(--accent); text-decoration: underline; } #about #myself .explorer-thumb img { aspect-ratio: auto; max-height: none; image-rendering: auto; } #about #education .explorer-thumb img { aspect-ratio: auto; background: #fff; padding: 14px; image-rendering: auto; } @media (max-width:600px){ .interest-grid {  grid-template-columns: 1fr; } }</style>
+    </head>
+    <body>
+        <header>
+            <nav class="wrap">
+                <button aria-expanded="false" aria-label="Menu" id="menu">
+                    ☰
+</button>
+                <div class="links">
+                    <a aria-current="page" class="current" data-i18n-text='[[0, "Accueil", "Home"]]' href="index.html">
+      Accueil </a>
+                    <div class="dropdown">
+                        <button aria-controls="about-menu" aria-expanded="false" class="drop-toggle" data-i18n-text='[[0, "À propos ▾", "About Me ▾"]]'>
+                            À propos ▾
+</button>
+                        <div class="drop-menu" id="about-menu">
+                            <a data-i18n-text='[[0, "Présentation", "Myself"]]' href="index.html#myself">Présentation</a><a data-i18n-text='[[0, "Formation", "Education"]]' href="index.html#education">Formation</a><a data-i18n-text='[[0, "Centres d’intérêt", "Interests"]]' href="index.html#interests">Centres d’intérêt</a><a data-i18n-text='[[0, "Contact", "Contact"]]' href="index.html#contact">Contact</a>
+                        </div>
+                    </div>
+                    <a data-i18n-text='[[0, "Compétences", "Skills"]]' href="skills.html">
+      Compétences </a>
+                    <a data-i18n-text='[[0, "Réalisations", "Achievements"]]' href="projects.html">
+      Réalisations </a>
+                    <div class="socials">
+                        <a aria-label="LinkedIn" class="social" href="https://www.linkedin.com/in/harvey-mouanda-893aa3439/" rel="noopener noreferrer" target="_blank"> <i aria-hidden="true" class="devicon-linkedin-plain hybrid-devicon" hidden=""></i><img alt="" class="hybrid-fallback" height="26" src="assets/icons/linkedin-social.svg" width="26"/> </a>
+                        <a aria-label="GitHub" class="social" href="https://github.com/Hoardjin" rel="noopener noreferrer" target="_blank" title="GitHub"> <img alt="" class="hybrid-fallback" height="26" src="assets/icons/github-social.svg" width="26"/> </a>
+                    </div>
+                    <div aria-label="Language / Langue" class="language-switch" role="group">
+                        <button aria-pressed="true" data-lang="fr" type="button">FR</button><button aria-pressed="false" data-lang="en" type="button">EN</button>
+                    </div>
+                </div>
+            </nav>
+        </header>
+        <main id="home">
+            <section class="hero wrap">
+                <div>
+                    <p class="status" data-i18n-text='[[0, &quot;● EN RECHERCHE D’ALTERNANCE · IA / DATA&quot;, &quot;● OPEN TO WORK-STUDY · AI / DATA&quot;]]'>&#9679; EN RECHERCHE D&rsquo;ALTERNANCE</p>
+                    <p class="mono">
+      &gt; INITIALIZING PORTFOLIO... </p>
+                    <h1>
+      Harvey <br/> <span>
+       Mouanda </span></h1>
+                    <h2 data-i18n-text='[[0, "Étudiant en IA &amp; Data Science", "AI &amp; Data Science Student"]]'>Étudiant en IA &amp; Data Science<span class="cursor"> _</span></h2>
+                    <p data-i18n-text='[[0, "Étudiant en 4ᵉ année à aivancity, je recherche une alternance en IA ou Data (6 à 12 mois) à partir de janvier 2027.", "Fourth-year student at aivancity, seeking a 6 to 12-month work-study position in AI or Data starting in January 2027."]]'>Étudiant en 4ᵉ année à aivancity, je recherche une alternance en IA ou Data (6 à 12 mois) à partir de janvier 2027.</p>
+                    <div class="actions">
+                        <a class="btn primary" data-i18n-text='[[0, "Découvrir mes réalisations ↗", "Explore my work ↗"]]' href="projects.html">
+       Découvrir mes réalisations ↗ </a>
+                        <a class="btn" data-i18n-text='[[0, "Me contacter", "Contact Me"]]' href="index.html#contact">
+       Me contacter </a>
+                    </div>
+                </div>
+                <div class="terminal">
+                    <div class="terminal-bar">
+                        ● ● ●
+</div>
+                    <img alt="Portrait en pixel art" data-i18n-alt='["Portrait en pixel art", "Pixel art portrait"]' data-pg-alt-review="image" height="450" src="WhatsApp%20Image%202026-09-23%20at%2016.14.28.jpeg" style="max-width:90%;height:auto;" width="450"/>
+                    <div class="terminal-code"></div>
+                </div>
+            </section>
+            <section class="wrap section" id="about">
+                <p class="eyebrow">
+     01 / PLAYER PROFILE </p>
+                <h2 data-i18n-text='[[0, "À propos", "About Me"]]'>
+     À propos </h2>
+                <div class="slide-explorer about-tabs" data-explorer="">
+                    <div aria-label="Sélectionner une rubrique" class="explorer-rail" data-i18n-aria-label='["Sélectionner une rubrique", "Select a section"]'>
+                        <button aria-controls="myself" aria-expanded="false" class="explorer-choice" id="trigger-myself" type="button"><span class="choice-num">01</span><span data-i18n-text='[[0, "Présentation", "Myself"]]'>Présentation</span><span aria-hidden="true" class="choice-arrow">›</span></button><button aria-controls="education" aria-expanded="false" class="explorer-choice" id="trigger-education" type="button"><span class="choice-num">02</span><span data-i18n-text='[[0, "Formation", "Education"]]'>Formation</span><span aria-hidden="true" class="choice-arrow">›</span></button><button aria-controls="interests" aria-expanded="false" class="explorer-choice" id="trigger-interests" type="button"><span class="choice-num">03</span><span data-i18n-text='[[0, "Centres d’intérêt", "Interests"]]'>Centres d’intérêt</span><span aria-hidden="true" class="choice-arrow">›</span></button><button aria-controls="contact" aria-expanded="false" class="explorer-choice" id="trigger-contact" type="button"><span class="choice-num">04</span><span data-i18n-text='[[0, "Contact", "Contact"]]'>Contact</span><span aria-hidden="true" class="choice-arrow">›</span></button>
+                    </div>
+                    <div class="explorer-stage">
+                        <p class="explorer-prompt" data-i18n-text='[[0, "&gt; SÉLECTIONNER UN MODULE_", "&gt; SELECT A MODULE TO EXPLORE_"]]'>&gt; SÉLECTIONNER UN MODULE_</p>
+                        <article aria-labelledby="trigger-myself" class="explorer-panel" hidden="" id="myself" tabindex="-1">
+                            <div class="about-copy">
+                                <h3 data-i18n-text='[[0, "Qui suis-je ?", "Who am I?"]]'>Qui suis-je ?</h3>
+                                <p data-i18n-text='[[0, "Passionné par l’intelligence artificielle, la science des données et les nouvelles technologies, je suis actuellement étudiant en quatrième année du Programme Grande École d’aivancity. Curieux, créatif et animé par une volonté constante d’apprendre, j’aime comprendre le fonctionnement des systèmes intelligents et explorer les possibilités offertes par les innovations technologiques.", "Passionate about artificial intelligence, data science and emerging technologies, I am currently a fourth-year student in aivancity’s Grande École programme. Curious, creative and eager to learn, I enjoy understanding intelligent systems and exploring the possibilities of technological innovation."]]'>Passionné par l’intelligence artificielle, la science des données et les nouvelles technologies, je suis actuellement étudiant en quatrième année du Programme Grande École d’aivancity. Curieux, créatif et animé par une volonté constante d’apprendre, j’aime comprendre le fonctionnement des systèmes intelligents et explorer les possibilités offertes par les innovations technologiques.</p>
+                                <h3 data-i18n-text='[[0, "Mon parcours et mes compétences", "My background and skills"]]'>Mon parcours et mes compétences</h3>
+                                <p data-i18n-text='[[0, "Au cours de ma formation, j’ai acquis un ensemble de connaissances et de compétences techniques que je présente également dans ce portfolio. Mes différents projets académiques et professionnels m’ont permis de transformer mes connaissances théoriques en solutions concrètes, tout en développant mon autonomie, mon esprit analytique et ma capacité à résoudre des problématiques complexes.", "Throughout my education, I have acquired technical knowledge and skills presented in this portfolio. My academic and professional projects have enabled me to turn theory into practical solutions while developing independence, analytical thinking and problem-solving skills."]]'>Au cours de ma formation, j’ai acquis un ensemble de connaissances et de compétences techniques que je présente également dans ce portfolio. Mes différents projets académiques et professionnels m’ont permis de transformer mes connaissances théoriques en solutions concrètes, tout en développant mon autonomie, mon esprit analytique et ma capacité à résoudre des problématiques complexes.</p>
+                                <h3 data-i18n-text='[[0, "Mes ambitions professionnelles", "My career ambitions"]]'>Mes ambitions professionnelles</h3>
+                                <p data-i18n-text='[[0, "Aujourd’hui, je souhaite mettre mes compétences en pratique au sein d’une entreprise innovante, collaborer avec des professionnels passionnés et contribuer à des projets à forte valeur ajoutée.", "I now wish to apply my skills in an innovative company, collaborate with passionate professionals and contribute to high-value projects."]]'>Aujourd’hui, je souhaite mettre mes compétences en pratique au sein d’une entreprise innovante, collaborer avec des professionnels passionnés et contribuer à des projets à forte valeur ajoutée.</p>
+                                <p data-i18n-text='[[0, "Je recherche ainsi une alternance de 6 à 12 mois en Intelligence Artificielle ou Data à partir de janvier 2027, afin d’enrichir mon expérience professionnelle, de relever de nouveaux défis et de poursuivre mon évolution dans un domaine qui me passionne.", "I am seeking a 6 to 12-month work-study placement in AI or Data starting in January 2027, to gain professional experience, take on new challenges and continue growing in a field I am passionate about."]]'>Je recherche ainsi une alternance de 6 à 12 mois en Intelligence Artificielle ou Data à partir de janvier 2027, afin d’enrichir mon expérience professionnelle, de relever de nouveaux défis et de poursuivre mon évolution dans un domaine qui me passionne.</p>
+                            </div>
+                            <figure class="explorer-thumb">
+                                <img alt="Illustration de programmation dans un environnement rétro-tech" data-i18n-alt='["Illustration de programmation dans un environnement rétro-tech", "Retro-tech programming illustration"]' src="assets/presentation.png"/>
+                            </figure>
+                        </article>
+                        <article aria-labelledby="trigger-education" class="explorer-panel" hidden="" id="education" tabindex="-1">
+                            <div class="about-copy">
+                                <h3 data-i18n-text='[[0, "Formation", "Education"]]'>Formation</h3>
+                                <h4 data-i18n-text='[[0, "aivancity — Programme Grande École", "aivancity — Grande École Programme"]]'>aivancity — Programme Grande École</h4>
+                                <a class="education-address" href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x47e67bb6f5f17017:0xb5e0e032cdee233f?sa=X&amp;ved=1t:8290&amp;ictx=111" rel="noopener noreferrer" target="_blank">📍 151 Bd Maxime Gorki, 94800 Villejuif</a>
+                                <p data-i18n-text='[[0, "Intelligence Artificielle &amp; Data Science · 2023–2028 · Quatrième année", "Artificial Intelligence &amp; Data Science · 2023–2028 · Fourth year"]]'>Intelligence Artificielle &amp; Data Science · 2023–2028 · Quatrième année</p>
+                                <h4 data-i18n-text='[[0, "Une formation entre technologie, management et éthique", "Technology, management and ethics"]]'>Une formation entre technologie, management et éthique</h4>
+                                <p data-i18n-text='[[0, "À aivancity, je suis une formation pluridisciplinaire qui combine intelligence artificielle, data science, management et réflexion éthique. Cette approche me permet de développer à la fois des compétences techniques solides et une compréhension des enjeux stratégiques, économiques et humains liés aux projets d’innovation.", "At aivancity, I follow a multidisciplinary programme combining artificial intelligence, data science, management and ethics. This approach helps me build technical skills and understand the strategic, economic and human challenges of innovation."]]'>À aivancity, je suis une formation pluridisciplinaire qui combine intelligence artificielle, data science, management et réflexion éthique. Cette approche me permet de développer à la fois des compétences techniques solides et une compréhension des enjeux stratégiques, économiques et humains liés aux projets d’innovation.</p>
+                                <p data-i18n-text='[[0, "Elle me prépare à concevoir des solutions intelligentes, performantes et responsables, capables de répondre aux besoins concrets des entreprises et de la société.", "It prepares me to design effective, responsible intelligent solutions that meet the needs of businesses and society."]]'>Elle me prépare à concevoir des solutions intelligentes, performantes et responsables, capables de répondre aux besoins concrets des entreprises et de la société.</p>
+                            </div>
+                            <figure class="explorer-thumb">
+                                <img alt="Logo aivancity" data-i18n-alt='["Logo aivancity", "aivancity logo"]' src="assets/aivancity.png"/>
+                            </figure>
+                        </article>
+                        <article aria-labelledby="trigger-interests" class="explorer-panel" hidden="" id="interests" tabindex="-1">
+                            <div class="about-copy">
+                                <h3 data-i18n-text='[[0, "Centres d’intérêt", "Interests"]]'>Centres d’intérêt</h3>
+                                <div class="interest-grid">
+                                    <div class="interest-card">
+                                        <span aria-hidden="true" class="interest-icon">♫</span>
+                                        <h4 data-i18n-text='[[0, "Musique", "Music"]]'>Musique</h4>
+                                        <p data-i18n-text='[[0, "La musique occupe une place importante dans mon quotidien. Elle constitue pour moi une source d’inspiration, de créativité et de concentration, notamment lorsque je travaille sur mes projets personnels.", "Music is an important part of my everyday life. It inspires creativity and helps me concentrate, especially when working on personal projects."]]'>La musique occupe une place importante dans mon quotidien. Elle constitue pour moi une source d’inspiration, de créativité et de concentration, notamment lorsque je travaille sur mes projets personnels.</p>
+                                    </div>
+                                    <div class="interest-card">
+                                        <span aria-hidden="true" class="interest-icon">✜</span>
+                                        <h4 data-i18n-text='[[0, "Jeux vidéo", "Video games"]]'>Jeux vidéo</h4>
+                                        <p data-i18n-text='[[0, "Passionné par les jeux vidéo, je m’intéresse autant à leur univers qu’à leur conception. J’aime explorer les mécaniques de jeu, la programmation, la création de contenus personnalisés, la modélisation 3D et les effets visuels.", "I am passionate about video games, both their worlds and their design. I enjoy exploring game mechanics, programming, modding, 3D modelling and visual effects."]]'>Passionné par les jeux vidéo, je m’intéresse autant à leur univers qu’à leur conception. J’aime explorer les mécaniques de jeu, la programmation, la création de contenus personnalisés, la modélisation 3D et les effets visuels.</p>
+                                    </div>
+                                    <div class="interest-card">
+                                        <span aria-hidden="true" class="interest-icon">⌘</span>
+                                        <h4 data-i18n-text='[[0, "Informatique", "Computing"]]'>Informatique</h4>
+                                        <p data-i18n-text='[[0, "Au-delà de ma formation, l’informatique est une véritable passion. J’aime expérimenter de nouvelles technologies, développer des projets personnels, automatiser des tâches et explorer différents environnements de programmation. Cette curiosité me pousse à apprendre continuellement et à relever de nouveaux défis techniques.", "Beyond my studies, computing is a genuine passion. I enjoy experimenting with technologies, developing personal projects, automating tasks and exploring programming environments. Curiosity motivates me to keep learning and tackle new challenges."]]'>Au-delà de ma formation, l’informatique est une véritable passion. J’aime expérimenter de nouvelles technologies, développer des projets personnels, automatiser des tâches et explorer différents environnements de programmation. Cette curiosité me pousse à apprendre continuellement et à relever de nouveaux défis techniques.</p>
+                                    </div>
+                                    <div class="interest-card">
+                                        <span aria-hidden="true" class="interest-icon">≈</span>
+                                        <h4 data-i18n-text='[[0, "Natation", "Swimming"]]'>Natation</h4>
+                                        <p data-i18n-text='[[0, "La natation est une activité qui me permet de maintenir un équilibre entre mes études, mes projets personnels et mon bien-être. Elle favorise la discipline, la persévérance et le dépassement de soi.", "Swimming helps me balance my studies, personal projects and well-being. It encourages discipline, perseverance and personal growth."]]'>La natation est une activité qui me permet de maintenir un équilibre entre mes études, mes projets personnels et mon bien-être. Elle favorise la discipline, la persévérance et le dépassement de soi.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                        
+                        <article aria-labelledby="trigger-contact" class="explorer-panel" hidden="" id="contact" tabindex="-1">
+                            <div class="about-copy">
+                                <h3>
+       Contact </h3>
+                                <p data-i18n-text='[[0, "En recherche d’une alternance en IA et Data Science.", "Open to AI &amp; Data Science work-study opportunities."]]'>
+       En recherche d’une alternance en IA et Data Science. </p>
+                                <p><span data-i18n-text='[[0, "Téléphone", "Phone"]]'>Téléphone</span> : <a href="tel:+33765689957">+33 7 65 68 99 57</a></p>
+                                <div class="socials">
+                                    <a aria-label="LinkedIn" class="social" href="https://www.linkedin.com/in/harvey-mouanda-893aa3439/" rel="noopener noreferrer" target="_blank"> <i aria-hidden="true" class="devicon-linkedin-plain hybrid-devicon" hidden=""></i><img alt="" class="hybrid-fallback" height="26" src="assets/icons/linkedin-social.svg" width="26"/> </a>
+                                    <a aria-label="GitHub" class="social" href="https://github.com/Hoardjin" rel="noopener noreferrer" target="_blank" title="GitHub"> <i aria-hidden="true" class="devicon-github-original hybrid-devicon" hidden=""></i><img alt="" class="hybrid-fallback" height="26" src="assets/icons/github-social.svg" width="26"/> </a>
+                                </div>
+                            </div>
+                            
+                        </article>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="wrap" data-i18n-text='[[2, "Harvey Mouanda · Réalisé avec HTML, CSS, JS et jQuery", "Harvey Mouanda · Built with HTML, CSS, JS &amp; jQuery"]]'>
+            ©
+            <span id="year">
+    2026 </span>
+            Harvey Mouanda · Réalisé avec HTML, CSS, JS et jQuery
+        </footer>
+    </body>
+</html>

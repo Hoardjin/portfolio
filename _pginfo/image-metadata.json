@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "assets": {
+    "image-mwz6eez3-vxwkqe6wwrr": {
+      "id": "image-mwz6eez3-vxwkqe6wwrr",
+      "source": "project:assets/portrait-pixel.png",
+      "remembered": {},
+      "suggestions": {},
+      "revision": "sha256:f58407b89330fed008c32af7551327f001b6b1781899627b4a99bf7e221b935c",
+      "available": true
+    }
+  },
+  "sources": {
+    "project:assets/portrait-pixel.png": {
+      "asset": "image-mwz6eez3-vxwkqe6wwrr",
+      "kind": "original",
+      "cropToken": null
+    }
+  }
+}
